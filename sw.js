@@ -1,5 +1,5 @@
-const CACHE = 'english-daily-v1';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.svg', './icon-512.svg'];
+const CACHE = 'english-daily-v2';
+const FILES = ['./', './index.html', './content.js', './manifest.webmanifest', './icon-192.svg', './icon-512.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
   self.skipWaiting();
